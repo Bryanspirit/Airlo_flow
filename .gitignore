@@ -1,0 +1,4 @@
+.env
+logs/
+airflow-docker/
+my_airflow_project/
